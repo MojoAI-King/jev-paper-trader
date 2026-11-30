@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T04:08:09Z",
+  "generated": "2026-11-30T04:23:27Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-11-30T04:08:09Z",
+      "t": "2026-11-30T04:23:27Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-11-30T04:05:34Z",
+    "ts": "2026-11-30T04:20:30Z",
     "stages": [
       [
         "Fetched",
@@ -2963,7 +2963,7 @@
           99634.08
         ],
         [
-          "2026-11-30T04:08:09Z",
+          "2026-11-30T04:23:27Z",
           99634.08
         ]
       ]
@@ -4808,7 +4808,7 @@
           100126.35
         ],
         [
-          "2026-11-30T04:08:09Z",
+          "2026-11-30T04:23:27Z",
           100126.35
         ]
       ]
@@ -6653,7 +6653,7 @@
           70878.27
         ],
         [
-          "2026-11-30T04:08:09Z",
+          "2026-11-30T04:23:27Z",
           70878.27
         ]
       ]
@@ -8614,6 +8614,19 @@
   ],
   "feed": [
     {
+      "ts": "2026-11-30T04:23:22Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-11-30T04:20:30Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-11-30T04:05:34Z",
       "type": "scan",
       "fetched": 200,
@@ -9204,23 +9217,6 @@
       "q": "Will Ethereum dip to $1,500 in November?",
       "url": "https://polymarket.com/market/will-ethereum-dip-to-1500-in-november-2026",
       "probe": false
-    },
-    {
-      "ts": "2026-11-29T19:20:29Z",
-      "type": "bet",
-      "strategy": "favorites",
-      "side": "yes",
-      "price": 0.9352,
-      "amount": 773.41,
-      "p": 0.915,
-      "q": "Will there be more than 10 transit calls through the Strait of Hormuz from Nov 23, 2026 to Nov 29, 2026? (Above 10)",
-      "url": "https://kalshi.com/markets/kxhormuzweekly/will-there-be-more-than-10-transit-calls-through-the-strait/kxhormuzweekly-26nov29",
-      "probe": false
-    },
-    {
-      "ts": "2026-11-29T19:20:29Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
     }
   ],
   "plan_usage": {
@@ -10733,17 +10729,17 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-11-29T16:22:59Z",
-      "headline": "Another quiet half-day with nothing judged and nothing resolved. Only the three locked forward tests are visible, so there is nothing I'm allowed to tune; the one test that keeps losing real money, favorites, is down $28.0k and should be closed by Joey.",
+      "ts": "2026-11-30T04:23:00Z",
+      "headline": "A quiet half-day with nothing to act on: judging has produced no forecasts for 48 straight cycles, only the three locked strategies appear in the report, and the only new activity was 14 more favorites bets, so this review proposes no changes.",
       "went_well": [
-        "Mention follow is up $126 on 25 settled bets ($15 per $100 staked). Its 30-60c bets made +$220 on 12, but that is far too few to call it a finding.",
-        "Mention NO's losses stay small because its bets are tiny: down $366 on $3,041 staked across 93 settled, about $30 a bet.",
-        "Claude direct is still the only forecaster that edges out the market anywhere. In sports it scores 0.176 vs the market's 0.180 on 204 markets, a thin margin, and in culture 0.032 vs 0.074 on only 14 markets."
+        "Mention follow is up $126 on 25 settled bets (15 wins, 10 losses), about +$17 per $100 staked. Its 30-60c bets are +$220 on 12 (8 wins). Both counts are under 30, so this is noise, not a finding.",
+        "The 30c price floor is holding. None of the three strategies has placed a long-shot bet under 30c.",
+        "Claude direct is still the closest forecaster to the market. Its Brier score is 0.174 on 358 markets, against Jev + research's 0.208 on 1,382."
       ],
       "went_badly": [
-        "Favorites is down $28.0k on 426 settled bets (-$6.3 per $100 staked). It wins 88.5% of the time (377 of 426), but the prices it pays need it to win more often than that. It placed 7 more bets this half-day.",
-        "Mention NO loses at every price: -$12.5 per $100 at 30-60c (20 wins in 63) and -$14 per $100 at 60c and up (15 wins in 30). On 93 settled bets, that is starting to look real rather than bad luck.",
-        "All 48 cycles judged zero markets, again. Every forecaster still trails the market overall: on 956 paired markets the market scores 0.164 against Claude's 0.200 and Jev + research's 0.217. Main, original and the other non-locked strategies are still missing from this review, so tuning has been stuck"
+        "Favorites is down $29.1k on 438 settled bets, about -$6.40 per $100 staked. It wins 88% of the time (387 of 438), which isn't enough at the prices it pays. Its 42 open bets hold about $35k, roughly half its $70.9k bankroll, which is its exposure cap. It placed 14 more bets this half-day.",
+        "Mention NO is down $366 on 93 settled bets, about -$13 per $100. Its 30-60c bets won 20 of 63 (32%) and its 60c+ bets won 15 of 30 (50%). Both rates are below what those prices need.",
+        "The market's price still beats every forecaster. On 956 shared markets the market scores 0.164 Brier, Claude 0.200 and Jev + research 0.217, where lower is better. No forecasts were made in 48 cycles, so there is nothing new to learn."
       ]
     },
     "auto_start": true,
