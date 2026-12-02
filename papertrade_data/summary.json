@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T04:38:28Z",
+  "generated": "2026-12-02T04:53:26Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-02T04:38:28Z",
+      "t": "2026-12-02T04:53:26Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-02T04:35:45Z",
+    "ts": "2026-12-02T04:50:40Z",
     "stages": [
       [
         "Fetched",
@@ -3055,7 +3055,7 @@
           99634.08
         ],
         [
-          "2026-12-02T04:38:28Z",
+          "2026-12-02T04:53:26Z",
           99634.08
         ]
       ]
@@ -4992,7 +4992,7 @@
           100126.35
         ],
         [
-          "2026-12-02T04:38:28Z",
+          "2026-12-02T04:53:26Z",
           100126.35
         ]
       ]
@@ -6929,7 +6929,7 @@
           70558.99
         ],
         [
-          "2026-12-02T04:38:28Z",
+          "2026-12-02T04:53:26Z",
           70558.99
         ]
       ]
@@ -8476,6 +8476,19 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-02T04:53:22Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-12-02T04:50:40Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-02T04:35:45Z",
       "type": "scan",
       "fetched": 200,
@@ -9039,22 +9052,6 @@
       "amount": 47.3,
       "q": "Will Elon Musk post 380-399 tweets from November 24 to December 1, 2026?",
       "url": "https://polymarket.com/market/elon-musk-of-tweets-november-24-december-1-2026-380-399"
-    },
-    {
-      "ts": "2026-12-01T19:05:31Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-01T18:50:35Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
     }
   ],
   "plan_usage": {
@@ -10567,16 +10564,17 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-12-01T16:52:49Z",
-      "headline": "Little happened in this half day: judging is still stalled (48 cycles, 0 markets judged), only favorites placed bets (3), and all three visible strategies are locked, so there is nothing I can tune and no new proposal worth adding to the backlog.",
+      "ts": "2026-12-02T04:52:57Z",
+      "headline": "Nothing could be tuned this half-day: the review again shows only three strategies, all locked forward tests, and the forecasters judged zero markets in 48 cycles, so the only new activity was 7 more bets from the money-losing favorites strategy.",
       "went_well": [
-        "Mention follow is up $126 on $852 staked (about +$15 per $100, 15 wins in 25 settled). Its 30-60c bets made +$220 on 12, but under 30 results that is an experiment, not a finding.",
-        "Mention NO's losses are small in dollars: -$366 on $3,041 staked over 93 settled bets, about -$12 per $100, because its probe-sized stakes kept bets tiny."
+        "Mention follow is up $126 on $852 staked (+$15 per $100) over 25 settled bets, 15 won. Its 30-60c bets are +$220 on 12 (8 won). That is under 30 results, so it is noise, not a finding.",
+        "The bets are only probe-sized. Mention NO and Mention follow have staked about $3.9k combined, so their losing streaks cost little real bankroll.",
+        "Claude direct is the only forecaster near the market in its best category: sports Brier 0.176 against the market's 0.180 on 204 markets. Lower is better. That gap is still too small to bet on."
       ],
       "went_badly": [
-        "Favorites is down $29.7k on 477 settled bets (-$6 per $100). It wins 88.7% of the time (423 of 477), but its prices need roughly 94%, and it is still betting (3 more today, 23 open). This rests on plenty of data, so it is a finding.",
-        "The market still beats every forecaster. On 956 paired markets its Brier is 0.164, against 0.200 for Claude, 0.217 for Jev + research and 0.244 for Jev alone. The only exception is sports, where Claude is slightly ahead (0.176 vs 0.180 on 204), too small an edge to lean on. Every skill lambda is abo",
-        "Nothing has been judged in 48 cycles, and the Jev, Claude and sharp strategies are still missing from this report. Mention NO is losing at both prices it pays (30-60c: 20 wins in 63, -$223; 60c+: 15 wins in 30, -$143). The backlog already covers all of this: p46/p58/p77/p78 for judging, and p66/p72/"
+        "Favorites is down $29.4k on 483 settled bets, or -$5.9 per $100 staked. It wins 88.8% of the time, but its prices imply it needs to win about 94%. The bet count is large, so this is a real loss, and it is still placing bets (7 this period).",
+        "Mention NO is down $366 on 93 settled bets (-$12 per $100). It loses at 30-60c (20 of 63 won) and at 60c and up (15 of 30 won). Winning half the time at 60c+ prices is well short of break-even.",
+        "The market price still beats every forecaster. On 956 paired markets it scores 0.164, against Claude 0.200, Jev + research 0.217 and Jev alone 0.244. Judging remains stopped (0 markets judged), and main, original and the challengers are still missing, so the yardstick and gate ledger are empty. No p"
       ]
     },
     "auto_start": true,
