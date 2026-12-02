@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T02:23:20Z",
+  "generated": "2026-12-02T02:38:02Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-02T02:23:20Z",
+      "t": "2026-12-02T02:38:02Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -904,7 +904,7 @@
   ],
   "calibration": {
     "judged": 2159,
-    "resolved": 2123,
+    "resolved": 2124,
     "sources": [
       {
         "name": "jev_research",
@@ -915,8 +915,8 @@
       {
         "name": "jev_plain",
         "label": "Jev alone",
-        "brier": 0.22772614225153084,
-        "n": 2123
+        "brier": 0.22762010357815443,
+        "n": 2124
       },
       {
         "name": "claude_direct",
@@ -933,8 +933,8 @@
       {
         "name": "market",
         "label": "Market price",
-        "brier": 0.14573677461139897,
-        "n": 2123
+        "brier": 0.14569178366290017,
+        "n": 2124
       }
     ],
     "paired": {
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-02T02:20:40Z",
+    "ts": "2026-12-02T02:35:28Z",
     "stages": [
       [
         "Fetched",
@@ -3057,7 +3057,7 @@
           99634.08
         ],
         [
-          "2026-12-02T02:23:20Z",
+          "2026-12-02T02:38:02Z",
           99634.08
         ]
       ]
@@ -4994,7 +4994,7 @@
           100126.35
         ],
         [
-          "2026-12-02T02:23:20Z",
+          "2026-12-02T02:38:02Z",
           100126.35
         ]
       ]
@@ -6931,7 +6931,7 @@
           70558.99
         ],
         [
-          "2026-12-02T02:23:20Z",
+          "2026-12-02T02:38:02Z",
           70558.99
         ]
       ]
@@ -8455,6 +8455,19 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-02T02:35:28Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-02T02:35:28Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-02T02:20:40Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
@@ -9036,22 +9049,6 @@
       "judged": 0,
       "researched": 0,
       "bets": 0
-    },
-    {
-      "ts": "2026-12-01T15:50:25Z",
-      "type": "win",
-      "strategy": "favorites",
-      "amount": 82.7,
-      "q": "Will Donald Trump meet (including phone calls) Volodymyr Zelenskyy in Nov 2026?",
-      "url": "https://kalshi.com/markets/kxtrumpmeetm/will-donald-trump-meet-including-phone-calls-volodymyr-zelen/kxtrumpmeetm-26dec01"
-    },
-    {
-      "ts": "2026-12-01T15:50:25Z",
-      "type": "win",
-      "strategy": "favorites",
-      "amount": 63.21,
-      "q": "Will there be more than 290 transit calls through the Suez Canal from Nov 23, 2026 to Nov 29, 2026? (Above 290)",
-      "url": "https://kalshi.com/markets/kxsuezweekly/will-there-be-more-than-290-transit-calls-through-the-suez-c/kxsuezweekly-26nov29"
     }
   ],
   "plan_usage": {
@@ -9064,7 +9061,7 @@
   "research_per_day": 150,
   "cycles_24h": 96,
   "learning": {
-    "reviewed": 2123,
+    "reviewed": 2124,
     "post_mortems": 107,
     "win_reviews": 65,
     "calibration": [
@@ -9607,13 +9604,13 @@
       },
       {
         "category": "other",
-        "n": 355,
-        "jev_plain": 0.2134,
-        "market": 0.1378,
+        "n": 356,
+        "jev_plain": 0.2128,
+        "market": 0.1375,
         "jev_research": 0.2495,
         "claude_direct": 0.1793,
-        "n_jev_plain": 355,
-        "n_market": 355,
+        "n_jev_plain": 356,
+        "n_market": 356,
         "n_jev_research": 151,
         "n_claude_direct": 39
       },
