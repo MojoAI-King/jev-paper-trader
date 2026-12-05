@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:07:57Z",
+  "generated": "2026-12-05T01:23:15Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-05T01:07:57Z",
+      "t": "2026-12-05T01:23:15Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-05T01:05:31Z",
+    "ts": "2026-12-05T01:20:29Z",
     "stages": [
       [
         "Fetched",
@@ -1009,7 +1009,7 @@
     "bets": {
       "mention_no": 0,
       "mention_follow": 0,
-      "favorites": 2
+      "favorites": 1
     },
     "claude_calls": 0,
     "claude_limited": false,
@@ -1115,8 +1115,8 @@
       "unrealized": 0.0,
       "change": -30130.77,
       "realized": -30130.77,
-      "open": 27,
-      "open_cost": 26065.03,
+      "open": 28,
+      "open_cost": 27112.78,
       "settled": 504,
       "wins": 448,
       "losses": 56,
@@ -3117,7 +3117,7 @@
           99638.45
         ],
         [
-          "2026-12-05T01:07:57Z",
+          "2026-12-05T01:23:15Z",
           99638.45
         ]
       ]
@@ -5114,7 +5114,7 @@
           100222.92
         ],
         [
-          "2026-12-05T01:07:57Z",
+          "2026-12-05T01:23:15Z",
           100222.92
         ]
       ]
@@ -7111,7 +7111,7 @@
           69869.23
         ],
         [
-          "2026-12-05T01:07:57Z",
+          "2026-12-05T01:23:15Z",
           69869.23
         ]
       ]
@@ -7275,6 +7275,29 @@
           "p_side": 0.905,
           "edge": -0.0158,
           "opened": "2026-12-04T20:50:28Z",
+          "value": null
+        }
+      ]
+    },
+    {
+      "key": "polymarket:7425121",
+      "question": "Will the price of Bitcoin be less than $50,000 on December 5?",
+      "url": "https://polymarket.com/market/will-the-price-of-bitcoin-be-less-than-50000-on-december-5-2026",
+      "source": "polymarket",
+      "close_time": "2026-12-05T17:00:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "yes",
+          "contracts": 1100,
+          "cost_per": 0.9525,
+          "total_cost": 1047.75,
+          "p_side": 0.921,
+          "edge": -0.0315,
+          "opened": "2026-12-05T01:20:29Z",
           "value": null
         }
       ]
@@ -8624,6 +8647,31 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-05T01:20:29Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "yes",
+      "price": 0.9525,
+      "amount": 1047.75,
+      "p": 0.921,
+      "q": "Will the price of Bitcoin be less than $50,000 on December 5?",
+      "url": "https://polymarket.com/market/will-the-price-of-bitcoin-be-less-than-50000-on-december-5-2026",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-05T01:20:29Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-05T01:20:29Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 1
+    },
+    {
       "ts": "2026-12-05T01:05:31Z",
       "type": "bet",
       "strategy": "favorites",
@@ -9156,27 +9204,6 @@
       "ts": "2026-12-04T17:05:30Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-04T17:05:30Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-04T16:50:27Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-04T16:50:27Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
     }
   ],
   "plan_usage": {
@@ -9187,7 +9214,7 @@
   },
   "research_runs_today": 0,
   "research_per_day": 150,
-  "cycles_24h": 95,
+  "cycles_24h": 96,
   "learning": {
     "reviewed": 2124,
     "post_mortems": 107,
