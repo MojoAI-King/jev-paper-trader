@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:38:13Z",
+  "generated": "2026-12-06T17:53:42Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-06T17:38:13Z",
+      "t": "2026-12-06T17:53:42Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-06T17:35:28Z",
+    "ts": "2026-12-06T17:50:33Z",
     "stages": [
       [
         "Fetched",
@@ -3153,7 +3153,7 @@
           99638.45
         ],
         [
-          "2026-12-06T17:38:13Z",
+          "2026-12-06T17:53:42Z",
           99638.45
         ]
       ]
@@ -5186,7 +5186,7 @@
           100222.92
         ],
         [
-          "2026-12-06T17:38:13Z",
+          "2026-12-06T17:53:42Z",
           100222.92
         ]
       ]
@@ -7219,7 +7219,7 @@
           66040.67
         ],
         [
-          "2026-12-06T17:38:13Z",
+          "2026-12-06T17:53:42Z",
           66040.67
         ]
       ]
@@ -8801,6 +8801,24 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-06T17:53:37Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-12-06T17:50:33Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-06T17:50:33Z",
+      "type": "scan",
+      "fetched": 129,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-06T17:35:28Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
@@ -9326,24 +9344,6 @@
       "judged": 0,
       "researched": 0,
       "bets": 0
-    },
-    {
-      "ts": "2026-12-06T08:50:28Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-06T08:50:28Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-06T08:35:33Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
     }
   ],
   "plan_usage": {
@@ -10867,17 +10867,17 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-12-06T05:53:12Z",
-      "headline": "Nothing new happened in this half-day: the system judged no markets in 47 cycles, the three strategies still shown are all locked, and no forecaster beats the market price, so I am proposing no changes until the backlog Joey already has (p78/p79) is answered.",
+      "ts": "2026-12-06T17:53:13Z",
+      "headline": "In the last 12 hours only the locked favorites test placed bets (6), nothing was judged across 48 cycles, and no forecaster beats the market price; with every visible strategy locked and judging still broken, this review proposes no new changes and waits on Joey's answer to p78.",
       "went_well": [
-        "Mention follow is up $223 on 27 settled bets (17 wins, 10 losses), about +$26 per $100 staked. All of that comes from its 30-60c bets: +$317 on 14, 10 of which won. Under 30 settled, this is still noise, not a finding.",
-        "Claude direct remains the best of our forecasters. On the 956 markets every forecaster answered, it scores 0.200 Brier, against 0.217 for Jev + research and 0.244 for Jev alone. In sports it edges the market, 0.176 vs 0.180 on 204 markets, a gap too small to call real.",
-        "The 30c price floor is holding: none of the three strategies has placed a long-shot bet since it was set."
+        "Mention follow is up $223 on 27 settled bets (about +$26 per $100). Its 30-60c bets won 10 of 14 for +$317. That is under 30 markets, so it is noise and not yet a finding.",
+        "Claude direct is the closest forecaster to the market. On 956 paired markets it scores a Brier of 0.200 against the market's 0.164 (lower is better). Jev + research scores 0.217 on the same markets.",
+        "In culture, Claude scores 0.032 against the market's 0.074. That rests on only 14 markets, so it is a hint and not a finding."
       ],
       "went_badly": [
-        "Favorites has lost $33.1k, about $6.30 per $100 staked on 515 settled bets. It wins 88% of the time (455 of 515), but that is not often enough for the prices it pays, and it is now down to $66.9k with 27 bets still open. It is locked, so I can't change it, and closing it has been asked for several t",
-        "Mention NO is down $362 on 96 settled bets, winning 37 and losing 59, or about -$12 per $100. It loses in both price bands: -$222 at 30-60c (65 bets) and -$140 at 60c and up (31 bets). This happened even though its source, mention_prior, has a positive skill estimate (lambda 0.0127 on 1,497 markets)",
-        "The market price still beats every forecaster: 0.146 Brier all time against 0.174 for Claude and 0.208 for Jev + research, and 0.164 against 0.200 on paired markets. Meanwhile 0 markets were judged in 47 cycles, main, original and the other strategies are missing from the report, and the yardstick a"
+        "Favorites has lost $34.0k on 518 settled bets, about -$6.4 per $100. It wins 88% of the time, which is not enough at the prices it pays. It is locked, so I can't change it, and it is still betting (6 new bets this period).",
+        "Mention NO is down $362 on 96 settled bets, about -$12 per $100. Its 30-60c NO bets won only 21 of 65 (32%), well below what those prices need to break even. It is also locked.",
+        "Judging is still broken: 48 cycles judged 0 markets and 0 were reviewed. The Jev and Claude strategies are missing from this report, and the last three Claude challengers (ch55, ch61, ch62) were marked invalid with no reason given. A new challenger would likely get no forecasts, and p46 through p79 "
       ]
     },
     "auto_start": true,
