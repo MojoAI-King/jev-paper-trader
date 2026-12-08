@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:52:59Z",
+  "generated": "2026-12-08T06:07:58Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-08T05:52:59Z",
+      "t": "2026-12-08T06:07:58Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-08T05:50:41Z",
+    "ts": "2026-12-08T06:05:28Z",
     "stages": [
       [
         "Fetched",
@@ -3207,7 +3207,7 @@
           99638.45
         ],
         [
-          "2026-12-08T05:52:59Z",
+          "2026-12-08T06:07:58Z",
           99638.45
         ]
       ]
@@ -5296,7 +5296,7 @@
           100222.92
         ],
         [
-          "2026-12-08T05:52:59Z",
+          "2026-12-08T06:07:58Z",
           100222.92
         ]
       ]
@@ -7385,7 +7385,7 @@
           63651.21
         ],
         [
-          "2026-12-08T05:52:59Z",
+          "2026-12-08T06:07:58Z",
           63651.21
         ]
       ]
@@ -8875,6 +8875,19 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-08T06:07:52Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-12-08T06:05:28Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-08T05:50:41Z",
       "type": "win",
       "strategy": "favorites",
@@ -9513,22 +9526,6 @@
     },
     {
       "ts": "2026-12-07T13:35:25Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-07T13:20:33Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-07T13:05:31Z",
       "type": "scan",
       "fetched": 200,
       "judged": 0,
@@ -11057,17 +11054,16 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-12-07T18:07:34Z",
-      "headline": "A quiet half day: favorites placed 3 bets and the forecasters judged nothing for the 48th cycle running, so with all three visible strategies locked and the fix list still unanswered, this review proposes no changes.",
+      "ts": "2026-12-08T06:07:37Z",
+      "headline": "In the last half day nothing was judged in 47 cycles and the only new bets were 6 by favorites. All three visible strategies are locked, so there is nothing I can usefully tune, and I am adding no proposals to a code backlog that already repeats itself.",
       "went_well": [
-        "Mention follow is up $223 on 27 settled bets (17 wins), about +$26 per $100 staked. Its coin-flip bets (30-60c) made +$317 on 14 bets with 10 wins. That rests on under 30 markets, so it is mostly noise, not a finding.",
-        "The 30c price floor is holding. None of the three strategies has placed a long-shot bet under 30c.",
-        "Mention NO's losses are small in dollars: -$362 on about $2.9k of settled stake across 96 bets."
+        "Mention follow is +$223 on 27 settled bets (17 wins), about +$26 per $100 staked. Its 30-60c bets are +$317 on 14. That is under 30 markets, so it is still mostly noise, not a finding.",
+        "Mention NO's losses are small: -$362 on 96 settled bets, about -$12 per $100, with its stakes kept tiny at $3.0k in total."
       ],
       "went_badly": [
-        "Favorites is down $36.4k on 534 settled bets. It won 470 (88%), yet lost about $6.70 per $100 on $543k staked. Winning that often still doesn't cover the prices it pays, and the test is still running.",
-        "Mention NO loses about $12 per $100 on 96 settled bets (37 wins). It loses at both coin-flip prices (-$222 on 65) and favorite prices (-$140 on 31). Its source's skill estimate is nonetheless positive (lambda 0.0127 on 1,497 markets), so Kelly sizing is on for a strategy that loses money.",
-        "No forecaster beats the market. On 956 paired markets the market scores 0.164 Brier, Claude direct 0.200, Jev + research 0.217 and Jev alone 0.244. Judging has also produced nothing in 48 cycles, and the Jev and Claude strategies are missing from this report."
+        "Judging has stopped. There were 47 cycles this period, 0 markets judged and 0 resolved and reviewed, so Jev and Claude are producing no new forecasts and none of their strategies appear in this report.",
+        "Favorites is down $36.3k on 536 settled bets, about -$6.7 per $100 staked. It wins 88% (472 of 536), which is not enough at the prices it pays. It is still betting (6 bets this period) while the proposals to close it (p66, p70, p73, p76) wait for an answer.",
+        "The market price still beats every forecaster. On 956 paired markets its Brier score is 0.164, against 0.200 for Claude direct, 0.217 for Jev + research and 0.244 for Jev alone. Every measured skill lambda is near zero (the highest is 0.0165, for mention_prior)."
       ]
     },
     "auto_start": true,
