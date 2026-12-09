@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T05:53:11Z",
+  "generated": "2026-12-09T06:08:29Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-09T05:53:11Z",
+      "t": "2026-12-09T06:08:29Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-09T05:50:36Z",
+    "ts": "2026-12-09T06:05:37Z",
     "stages": [
       [
         "Fetched",
@@ -3239,7 +3239,7 @@
           99677.74
         ],
         [
-          "2026-12-09T05:53:11Z",
+          "2026-12-09T06:08:29Z",
           99677.74
         ]
       ]
@@ -5360,7 +5360,7 @@
           100222.92
         ],
         [
-          "2026-12-09T05:53:11Z",
+          "2026-12-09T06:08:29Z",
           100222.92
         ]
       ]
@@ -7481,7 +7481,7 @@
           61264.79
         ],
         [
-          "2026-12-09T05:53:11Z",
+          "2026-12-09T06:08:29Z",
           61264.79
         ]
       ]
@@ -8810,6 +8810,19 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-09T06:08:25Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-12-09T06:05:37Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-09T05:50:36Z",
       "type": "scan",
       "fetched": 200,
@@ -9445,26 +9458,6 @@
       "amount": 27.79,
       "q": "Will there be more than 20 transit calls through the Strait of Hormuz from Nov 30, 2026 to Dec 6, 2026? (Above 20)",
       "url": "https://kalshi.com/markets/kxhormuzweekly/will-there-be-more-than-20-transit-calls-through-the-strait/kxhormuzweekly-26dec06"
-    },
-    {
-      "ts": "2026-12-08T15:20:26Z",
-      "type": "bet",
-      "strategy": "favorites",
-      "side": "no",
-      "price": 0.9476,
-      "amount": 940.97,
-      "p": 0.9335,
-      "q": "Will the price of Bitcoin be above $50,000 on December 9?",
-      "url": "https://polymarket.com/market/bitcoin-above-50k-on-december-9-2026",
-      "probe": false
-    },
-    {
-      "ts": "2026-12-08T15:20:26Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 1
     }
   ],
   "plan_usage": {
@@ -10988,16 +10981,17 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-12-08T18:07:52Z",
-      "headline": "Nothing has been judged for weeks and we can only see three strategies, all locked, so today's review describes them and proposes no changes. Fixes already requested in p78 and p79 are still waiting.",
+      "ts": "2026-12-09T06:08:07Z",
+      "headline": "In the last 12 hours nothing was judged and only favorites placed bets (4). All three visible strategies are locked forward tests, so there is nothing to tune, and the blockers are already in Joey's queue (p78, p79). Today I am proposing nothing rather than adding another duplicate.",
       "went_well": [
-        "Mention follow is up $223 on $852 staked (+$26 per $100), 17 wins in 27 settled. Its 30-60c bets are +$317 on 14. With under 30 resolved this is mostly noise, not a finding.",
-        "The rule that no strategy pays under 30c still holds: none of the three visible strategies has a long-shot bet."
+        "Mention follow is up $223 on $852 staked (+$26 per $100), winning 17 of 27 settled. Its 30-60c bets made +$317 on 14 (10 wins). That is under 30 markets, so it is a hint, not a finding.",
+        "Mention NO has stayed small: it is down only $322 on 97 settled bets, about 0.3% of its bankroll, because its stakes are tiny.",
+        "The 30c price floor is holding. None of the three strategies has bought a long shot under 30c."
       ],
       "went_badly": [
-        "Favorites is down $37.0k on 543 settled, about -$6.7 per $100 staked. It wins 88% of the time (478 of 543), but its prices need more than that. In the last 12 hours it placed the only 4 new bets, so the losing test is still running.",
-        "Mention NO is down $322 on 97 settled (-$10.6 per $100). Its 30-60c bets won 21 of 65 for -$222, and its 60c-and-up bets lost $101 on 32. That is enough results to say it is not beating the price.",
-        "Judging is still dead: 0 markets judged in 48 cycles, and main, original and the other Jev and Claude strategies are missing from the report. The market's price still out-forecasts all of ours on 956 paired markets (Brier 0.164, against Claude 0.200, Jev + research 0.217 and Jev alone 0.244)."
+        "Favorites is down $38.7k on 550 settled bets (-$6.9 per $100). It wins 87.8% of the time, but its prices need a higher win rate than that to break even, and it is still betting (4 bets in the last 12 hours, 20 open). Proposals p66, p70, p73 and p76, which would close it, are still unanswered.",
+        "Mention NO loses at every price on a meaningful count: 21 wins in 65 at 30-60c (-$222) and 17 in 32 at 60c and up (-$101), -$10.6 per $100 overall. Even so, its source's skill estimate is positive (lambda 0.044 on 1530 markets), so Kelly sizing may be on for a strategy that loses money (p67).",
+        "The market still beats every forecaster: 0.164 Brier against Claude's 0.200 and Jev + research's 0.217 on 956 paired markets. Meanwhile 48 cycles judged nothing, and the main, original and challenger strategies are missing from this report, so the yardstick and gate ledger are empty."
       ]
     },
     "auto_start": true,
