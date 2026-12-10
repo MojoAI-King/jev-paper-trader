@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:07:56Z",
+  "generated": "2026-12-10T21:23:02Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-10T21:07:56Z",
+      "t": "2026-12-10T21:23:02Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-10T21:05:21Z",
+    "ts": "2026-12-10T21:20:29Z",
     "stages": [
       [
         "Fetched",
@@ -1009,7 +1009,7 @@
     "bets": {
       "mention_no": 0,
       "mention_follow": 0,
-      "favorites": 1
+      "favorites": 2
     },
     "claude_calls": 0,
     "claude_limited": false,
@@ -1115,8 +1115,8 @@
       "unrealized": 0.0,
       "change": -38816.39,
       "realized": -38816.39,
-      "open": 20,
-      "open_cost": 17489.05,
+      "open": 22,
+      "open_cost": 19323.64,
       "settled": 567,
       "wins": 499,
       "losses": 68,
@@ -3289,7 +3289,7 @@
           99671.61
         ],
         [
-          "2026-12-10T21:07:56Z",
+          "2026-12-10T21:23:02Z",
           99671.61
         ]
       ]
@@ -5458,7 +5458,7 @@
           100216.79
         ],
         [
-          "2026-12-10T21:07:56Z",
+          "2026-12-10T21:23:02Z",
           100216.79
         ]
       ]
@@ -7627,7 +7627,7 @@
           61183.61
         ],
         [
-          "2026-12-10T21:07:56Z",
+          "2026-12-10T21:23:02Z",
           61183.61
         ]
       ]
@@ -8021,6 +8021,52 @@
           "p_side": 0.895,
           "edge": -0.0159,
           "opened": "2026-12-09T10:35:32Z",
+          "value": null
+        }
+      ]
+    },
+    {
+      "key": "kalshi:KXRT-ZER-60",
+      "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score? (Above 60)",
+      "url": "https://kalshi.com/markets/kxrt/zero-a-d-the-birth-of-christ-rotten-tomatoes-score/kxrt-zer",
+      "source": "kalshi",
+      "close_time": "2026-12-14T15:00:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "no",
+          "contracts": 991,
+          "cost_per": 0.9257,
+          "total_cost": 917.37,
+          "p_side": 0.9,
+          "edge": -0.0257,
+          "opened": "2026-12-10T21:20:29Z",
+          "value": null
+        }
+      ]
+    },
+    {
+      "key": "kalshi:KXUFCFIGHT-26DEC12PINEWE-EWE",
+      "question": "Chris Ewert wins",
+      "url": "https://kalshi.com/markets/kxufcfight/chris-ewert-wins/kxufcfight-26dec12pinewe",
+      "source": "kalshi",
+      "close_time": "2026-12-15T01:20:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "no",
+          "contracts": 1001,
+          "cost_per": 0.9163,
+          "total_cost": 917.22,
+          "p_side": 0.895,
+          "edge": -0.0213,
+          "opened": "2026-12-10T21:20:29Z",
           "value": null
         }
       ]
@@ -8922,6 +8968,43 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-10T21:20:29Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "no",
+      "price": 0.9163,
+      "amount": 917.22,
+      "p": 0.895,
+      "q": "Chris Ewert wins",
+      "url": "https://kalshi.com/markets/kxufcfight/chris-ewert-wins/kxufcfight-26dec12pinewe",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-10T21:20:29Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "no",
+      "price": 0.9257,
+      "amount": 917.37,
+      "p": 0.9,
+      "q": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score? (Above 60)",
+      "url": "https://kalshi.com/markets/kxrt/zero-a-d-the-birth-of-christ-rotten-tomatoes-score/kxrt-zer",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-10T21:20:29Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-10T21:20:29Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 2
+    },
+    {
       "ts": "2026-12-10T21:05:21Z",
       "type": "bet",
       "strategy": "favorites",
@@ -9445,39 +9528,6 @@
       "ts": "2026-12-10T13:20:31Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-10T13:20:31Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-10T13:05:37Z",
-      "type": "bet",
-      "strategy": "favorites",
-      "side": "no",
-      "price": 0.9555,
-      "amount": 909.64,
-      "p": 0.9305,
-      "q": "Will the price of Ethereum be above $1,600 on December 11?",
-      "url": "https://polymarket.com/market/ethereum-above-1600-on-december-11-2026",
-      "probe": false
-    },
-    {
-      "ts": "2026-12-10T13:05:37Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-10T13:05:37Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 1
     }
   ],
   "plan_usage": {
