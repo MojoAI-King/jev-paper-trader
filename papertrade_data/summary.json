@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T22:07:58Z",
+  "generated": "2026-12-10T22:22:54Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-10T22:07:58Z",
+      "t": "2026-12-10T22:22:54Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-10T22:05:26Z",
+    "ts": "2026-12-10T22:20:20Z",
     "stages": [
       [
         "Fetched",
@@ -1009,7 +1009,7 @@
     "bets": {
       "mention_no": 0,
       "mention_follow": 0,
-      "favorites": 1
+      "favorites": 2
     },
     "claude_calls": 0,
     "claude_limited": false,
@@ -1115,8 +1115,8 @@
       "unrealized": 0.0,
       "change": -38816.39,
       "realized": -38816.39,
-      "open": 27,
-      "open_cost": 23794.17,
+      "open": 29,
+      "open_cost": 25564.98,
       "settled": 567,
       "wins": 499,
       "losses": 68,
@@ -3289,7 +3289,7 @@
           99671.61
         ],
         [
-          "2026-12-10T22:07:58Z",
+          "2026-12-10T22:22:54Z",
           99671.61
         ]
       ]
@@ -5458,7 +5458,7 @@
           100216.79
         ],
         [
-          "2026-12-10T22:07:58Z",
+          "2026-12-10T22:22:54Z",
           100216.79
         ]
       ]
@@ -7627,7 +7627,7 @@
           61183.61
         ],
         [
-          "2026-12-10T22:07:58Z",
+          "2026-12-10T22:22:54Z",
           61183.61
         ]
       ]
@@ -7865,6 +7865,29 @@
       ]
     },
     {
+      "key": "kalshi:KXBTC-26DEC1117-B47750",
+      "question": "Bitcoin price range on Dec 11, 2026? ($47,500 to 47,999.99)",
+      "url": "https://kalshi.com/markets/kxbtc/bitcoin-price-range-on-dec-11-2026/kxbtc-26dec1117",
+      "source": "kalshi",
+      "close_time": "2026-12-11T22:00:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "no",
+          "contracts": 1001,
+          "cost_per": 0.9163,
+          "total_cost": 917.22,
+          "p_side": 0.89,
+          "edge": -0.0263,
+          "opened": "2026-12-10T22:20:20Z",
+          "value": null
+        }
+      ]
+    },
+    {
       "key": "kalshi:KXGOVTSHUTDOWN-26DEC12",
       "question": "Will the US government be shut down on Dec 12, 2026? (Yes)",
       "url": "https://kalshi.com/markets/kxgovtshutdown/will-the-us-government-be-shut-down-on-dec-12-2026/kxgovtshutdown-26dec12",
@@ -7883,6 +7906,29 @@
           "p_side": 0.905,
           "edge": -0.0207,
           "opened": "2026-12-10T02:05:23Z",
+          "value": null
+        }
+      ]
+    },
+    {
+      "key": "polymarket:7611451",
+      "question": "Will the price of Bitcoin be above $44,000 on December 12?",
+      "url": "https://polymarket.com/market/bitcoin-above-44k-on-december-12-2026",
+      "source": "polymarket",
+      "close_time": "2026-12-12T17:00:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "yes",
+          "contracts": 926,
+          "cost_per": 0.9218,
+          "total_cost": 853.59,
+          "p_side": 0.9085,
+          "edge": -0.0133,
+          "opened": "2026-12-10T22:20:20Z",
           "value": null
         }
       ]
@@ -9083,6 +9129,43 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-10T22:20:20Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "no",
+      "price": 0.9163,
+      "amount": 917.22,
+      "p": 0.89,
+      "q": "Bitcoin price range on Dec 11, 2026? ($47,500 to 47,999.99)",
+      "url": "https://kalshi.com/markets/kxbtc/bitcoin-price-range-on-dec-11-2026/kxbtc-26dec1117",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-10T22:20:20Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "yes",
+      "price": 0.9218,
+      "amount": 853.59,
+      "p": 0.9085,
+      "q": "Will the price of Bitcoin be above $44,000 on December 12?",
+      "url": "https://polymarket.com/market/bitcoin-above-44k-on-december-12-2026",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-10T22:20:20Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-10T22:20:20Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 2
+    },
+    {
       "ts": "2026-12-10T22:05:26Z",
       "type": "bet",
       "strategy": "favorites",
@@ -9640,35 +9723,6 @@
       "ts": "2026-12-10T14:50:37Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-10T14:50:37Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-10T14:35:29Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-10T14:35:29Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-10T14:20:23Z",
-      "type": "win",
-      "strategy": "favorites",
-      "amount": 71.93,
-      "q": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026? (Above 3.5%)",
-      "url": "https://kalshi.com/markets/kxcpiyoy/will-the-rate-of-cpi-inflation-be-above-3-5-for-the-year-end/kxcpiyoy-26nov"
     }
   ],
   "plan_usage": {
