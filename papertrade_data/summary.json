@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T01:52:56Z",
+  "generated": "2026-12-10T02:08:09Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-10T01:52:56Z",
+      "t": "2026-12-10T02:08:09Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-10T01:50:25Z",
+    "ts": "2026-12-10T02:05:23Z",
     "stages": [
       [
         "Fetched",
@@ -1009,7 +1009,7 @@
     "bets": {
       "mention_no": 0,
       "mention_follow": 0,
-      "favorites": 0
+      "favorites": 2
     },
     "claude_calls": 0,
     "claude_limited": false,
@@ -1112,11 +1112,11 @@
       "frozen": false,
       "gate_overrides": {},
       "marked": 60497.57,
-      "unrealized": 0.0,
+      "unrealized": -0.0,
       "change": -39502.43,
       "realized": -39502.43,
-      "open": 22,
-      "open_cost": 19468.53,
+      "open": 24,
+      "open_cost": 21282.98,
       "settled": 555,
       "wins": 487,
       "losses": 68,
@@ -3261,7 +3261,7 @@
           99671.61
         ],
         [
-          "2026-12-10T01:52:56Z",
+          "2026-12-10T02:08:09Z",
           99671.61
         ]
       ]
@@ -5402,7 +5402,7 @@
           100216.79
         ],
         [
-          "2026-12-10T01:52:56Z",
+          "2026-12-10T02:08:09Z",
           100216.79
         ]
       ]
@@ -7543,7 +7543,7 @@
           60497.57
         ],
         [
-          "2026-12-10T01:52:56Z",
+          "2026-12-10T02:08:09Z",
           60497.57
         ]
       ]
@@ -7919,6 +7919,29 @@
       ]
     },
     {
+      "key": "kalshi:KXGOVTSHUTDOWN-26DEC12",
+      "question": "Will the US government be shut down on Dec 12, 2026? (Yes)",
+      "url": "https://kalshi.com/markets/kxgovtshutdown/will-the-us-government-be-shut-down-on-dec-12-2026/kxgovtshutdown-26dec12",
+      "source": "kalshi",
+      "close_time": "2026-12-12T15:00:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "no",
+          "contracts": 980,
+          "cost_per": 0.9257,
+          "total_cost": 907.19,
+          "p_side": 0.905,
+          "edge": -0.0207,
+          "opened": "2026-12-10T02:05:23Z",
+          "value": null
+        }
+      ]
+    },
+    {
       "key": "polymarket:7581387",
       "question": "Will M\u00e1laga CF win on 2026-12-12?",
       "url": "https://polymarket.com/market/lal-mala-bar-2026-12-12-mala",
@@ -7960,6 +7983,29 @@
           "p_side": 0.91,
           "edge": -0.0307,
           "opened": "2026-12-08T22:20:34Z",
+          "value": null
+        }
+      ]
+    },
+    {
+      "key": "polymarket:6364436",
+      "question": "Government shutdown by December 12?",
+      "url": "https://polymarket.com/market/government-shutdown-by-december-12",
+      "source": "polymarket",
+      "close_time": "2026-12-13T04:59:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "no",
+          "contracts": 996,
+          "cost_per": 0.9109,
+          "total_cost": 907.26,
+          "p_side": 0.89,
+          "edge": -0.0209,
+          "opened": "2026-12-10T02:05:23Z",
           "value": null
         }
       ]
@@ -8884,6 +8930,43 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-10T02:05:23Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "no",
+      "price": 0.9257,
+      "amount": 907.19,
+      "p": 0.905,
+      "q": "Will the US government be shut down on Dec 12, 2026? (Yes)",
+      "url": "https://kalshi.com/markets/kxgovtshutdown/will-the-us-government-be-shut-down-on-dec-12-2026/kxgovtshutdown-26dec12",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-10T02:05:23Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "no",
+      "price": 0.9109,
+      "amount": 907.26,
+      "p": 0.89,
+      "q": "Government shutdown by December 12?",
+      "url": "https://polymarket.com/market/government-shutdown-by-december-12",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-10T02:05:23Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-10T02:05:23Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 2
+    },
+    {
       "ts": "2026-12-10T01:50:25Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
@@ -9471,42 +9554,6 @@
       "judged": 0,
       "researched": 0,
       "bets": 0
-    },
-    {
-      "ts": "2026-12-09T11:05:35Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-09T10:50:30Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-09T10:35:32Z",
-      "type": "bet",
-      "strategy": "favorites",
-      "side": "no",
-      "price": 0.9109,
-      "amount": 919.1,
-      "p": 0.895,
-      "q": "Will Ethereum dip to $1,200 December 7-13?",
-      "url": "https://polymarket.com/market/will-ethereum-dip-to-1200-december-7-13-2026",
-      "probe": false
-    },
-    {
-      "ts": "2026-12-09T10:35:32Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 1
     }
   ],
   "plan_usage": {
