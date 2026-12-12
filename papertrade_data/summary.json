@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T18:37:54Z",
+  "generated": "2026-12-12T18:53:29Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-12T18:37:54Z",
+      "t": "2026-12-12T18:53:29Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-12T18:35:24Z",
+    "ts": "2026-12-12T18:50:30Z",
     "stages": [
       [
         "Fetched",
@@ -3341,7 +3341,7 @@
           99671.61
         ],
         [
-          "2026-12-12T18:37:54Z",
+          "2026-12-12T18:53:29Z",
           99671.61
         ]
       ]
@@ -5562,7 +5562,7 @@
           100216.79
         ],
         [
-          "2026-12-12T18:37:54Z",
+          "2026-12-12T18:53:29Z",
           100216.79
         ]
       ]
@@ -7783,7 +7783,7 @@
           61241.42
         ],
         [
-          "2026-12-12T18:37:54Z",
+          "2026-12-12T18:53:29Z",
           61241.42
         ]
       ]
@@ -9469,6 +9469,24 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-12T18:53:23Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-12-12T18:50:30Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-12T18:50:30Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-12T18:35:24Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
@@ -9994,27 +10012,6 @@
       "ts": "2026-12-12T10:05:23Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-12T10:05:23Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-12T09:50:22Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-12T09:50:22Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
     }
   ],
   "plan_usage": {
@@ -11538,16 +11535,17 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-12-12T06:38:15Z",
-      "headline": "Another half day with nothing judged in 48 cycles; the only strategies in the report are three locked forward tests, so there is nothing I can tune, and I am adding no proposals to a backlog Joey has not answered.",
+      "ts": "2026-12-12T18:53:02Z",
+      "headline": "Nothing changed in the last 12 hours: no forecasts were judged, only 4 bets were placed (all by favorites), all three visible strategies are locked, and the code fixes that would unblock this review are still unanswered, so I am proposing nothing new.",
       "went_well": [
-        "Mention follow is up $217 on 28 settled bets, about +$25 per $100 staked. Its coin-flip bets at 30-60c went 10 for 15 (+$311). That rests on fewer than 30 markets, so it is mostly noise, not a finding.",
-        "Mention NO's small sizing keeps its losses small: -$328 on about $3.0k staked across 98 settled bets, roughly -$11 per $100."
+        "Mention follow is up $217 on $852 staked, about +$25 per $100, from 17 wins in 28 settled. Its coin-flip bets (30-60c) made $311 on 15. Both counts are under 30, so this is promising noise, not a finding.",
+        "The 30c price floor is holding: none of the three strategies has placed a long-shot bet.",
+        "Mention NO's losses are small next to its fake bankroll: -$328 on $3.0k staked over 98 settled, which is -$11 per $100, with equity at $99.7k."
       ],
       "went_badly": [
-        "Favorites is down $39.0k on 580 settled bets. It wins 88% of them (511 of 580) and still loses about $6.70 per $100, because its prices demand an even higher win rate. It placed 11 more bets this period and has 37 open.",
-        "The pipeline is still broken. Nothing was judged in 48 cycles, the yardstick and gate ledger are empty, and main, original, bold, calibrated and sharp are missing from the report, so main cannot be measured against original.",
-        "No forecaster beats the market. On 958 paired markets the market scores 0.164 Brier, against 0.200 for Claude direct, 0.217 for Jev + research and 0.245 for Jev alone (lower is better). Mention NO wins only 38 of 98 bets (39%), and its 30-60c bets lose about $12 per $100 on 66 settled."
+        "Favorites is down $38.8k on 584 settled bets, about -$6.60 per $100 staked, and equity is $61.2k. It wins 88% of the time, but at 60c and up that is not enough to cover what it pays. It is still locked, still betting (4 new bets today, 37 open), and nothing here lets me stop it.",
+        "No forecaster beats the market. On 958 markets where all four were scored, the market's Brier score is 0.164, against 0.200 for Claude direct, 0.217 for Jev + research and 0.245 for Jev alone (lower is better). Claude's narrow sports lead (0.176 vs 0.180 on 204 markets) is the only exception, and it",
+        "The pipeline still looks stalled. This cycle judged 0 markets and reviewed 0 resolved ones. Only 3 of the strategies appear in this report, and the last rule change was on 2026-10-11, two months ago. Mention NO wins 32% of its 30-60c bets (21 of 66) and 53% of its 60c+ bets (17 of 32), and loses mon"
       ]
     },
     "auto_start": true,
