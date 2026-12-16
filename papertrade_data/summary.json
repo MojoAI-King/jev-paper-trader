@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:52:56Z",
+  "generated": "2026-12-16T15:07:57Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-16T14:52:56Z",
+      "t": "2026-12-16T15:07:57Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-16T14:50:34Z",
+    "ts": "2026-12-16T15:05:30Z",
     "stages": [
       [
         "Fetched",
@@ -1009,7 +1009,7 @@
     "bets": {
       "mention_no": 0,
       "mention_follow": 0,
-      "favorites": 0
+      "favorites": 1
     },
     "claude_calls": 0,
     "claude_limited": false,
@@ -1020,7 +1020,9 @@
       "polymarket": 100,
       "kalshi": 100
     },
-    "problems": [],
+    "problems": [
+      "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    ],
     "cleared_gates": {
       "mention_no": 0,
       "mention_follow": 0,
@@ -1113,8 +1115,8 @@
       "unrealized": 0.0,
       "change": -40341.86,
       "realized": -40341.86,
-      "open": 23,
-      "open_cost": 19485.94,
+      "open": 24,
+      "open_cost": 20380.7,
       "settled": 644,
       "wins": 569,
       "losses": 75,
@@ -3503,7 +3505,7 @@
           99671.61
         ],
         [
-          "2026-12-16T14:52:56Z",
+          "2026-12-16T15:07:57Z",
           99671.61
         ]
       ]
@@ -5888,7 +5890,7 @@
           100216.79
         ],
         [
-          "2026-12-16T14:52:56Z",
+          "2026-12-16T15:07:57Z",
           100216.79
         ]
       ]
@@ -8273,7 +8275,7 @@
           59658.14
         ],
         [
-          "2026-12-16T14:52:56Z",
+          "2026-12-16T15:07:57Z",
           59658.14
         ]
       ]
@@ -8759,6 +8761,29 @@
           "p_side": 0.89,
           "edge": -0.0209,
           "opened": "2026-12-16T05:05:32Z",
+          "value": null
+        }
+      ]
+    },
+    {
+      "key": "kalshi:KXRT-DUNE-80",
+      "question": "Dune: Part Three Rotten Tomatoes score? (Above 80)",
+      "url": "https://kalshi.com/markets/kxrt/dune-part-three-rotten-tomatoes-score/kxrt-dune",
+      "source": "kalshi",
+      "close_time": "2026-12-21T15:00:00Z",
+      "category": null,
+      "price": null,
+      "price_at": null,
+      "positions": [
+        {
+          "strategy": "favorites",
+          "side": "no",
+          "contracts": 938,
+          "cost_per": 0.9539,
+          "total_cost": 894.76,
+          "p_side": 0.935,
+          "edge": -0.0189,
+          "opened": "2026-12-16T15:05:30Z",
           "value": null
         }
       ]
@@ -9637,6 +9662,31 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-16T15:05:30Z",
+      "type": "bet",
+      "strategy": "favorites",
+      "side": "no",
+      "price": 0.9539,
+      "amount": 894.76,
+      "p": 0.935,
+      "q": "Dune: Part Three Rotten Tomatoes score? (Above 80)",
+      "url": "https://kalshi.com/markets/kxrt/dune-part-three-rotten-tomatoes-score/kxrt-dune",
+      "probe": false
+    },
+    {
+      "ts": "2026-12-16T15:05:30Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-16T15:05:30Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 1
+    },
+    {
       "ts": "2026-12-16T14:50:34Z",
       "type": "scan",
       "fetched": 200,
@@ -10263,30 +10313,6 @@
     },
     {
       "ts": "2026-12-15T23:05:23Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-15T22:50:39Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 0
-    },
-    {
-      "ts": "2026-12-15T22:35:38Z",
-      "type": "win",
-      "strategy": "favorites",
-      "amount": 65.9,
-      "q": "Will FC Barcelona win on 2026-12-15?",
-      "url": "https://polymarket.com/market/cdr-zar-fcb-2026-12-15-fcb"
-    },
-    {
-      "ts": "2026-12-15T22:35:38Z",
       "type": "scan",
       "fetched": 200,
       "judged": 0,
