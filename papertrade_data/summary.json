@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T07:38:15Z",
+  "generated": "2026-12-19T07:53:30Z",
   "example": false,
   "question_set": "papertrade-v2",
   "start": 100000.0,
@@ -210,7 +210,7 @@
       "label": "Next Astra Model (6.1+) released by October 31, 2026?"
     },
     {
-      "t": "2026-12-19T07:38:15Z",
+      "t": "2026-12-19T07:53:30Z",
       "equity": 77929.24,
       "label": "Now (open bets valued at cost)"
     }
@@ -976,7 +976,7 @@
     }
   },
   "funnel": {
-    "ts": "2026-12-19T07:35:29Z",
+    "ts": "2026-12-19T07:50:34Z",
     "stages": [
       [
         "Fetched",
@@ -3569,7 +3569,7 @@
           99671.61
         ],
         [
-          "2026-12-19T07:38:15Z",
+          "2026-12-19T07:53:30Z",
           99671.61
         ]
       ]
@@ -6018,7 +6018,7 @@
           100216.79
         ],
         [
-          "2026-12-19T07:38:15Z",
+          "2026-12-19T07:53:30Z",
           100216.79
         ]
       ]
@@ -8467,7 +8467,7 @@
           58678.26
         ],
         [
-          "2026-12-19T07:38:15Z",
+          "2026-12-19T07:53:30Z",
           58678.26
         ]
       ]
@@ -10107,6 +10107,24 @@
   ],
   "feed": [
     {
+      "ts": "2026-12-19T07:53:25Z",
+      "type": "learn",
+      "text": "Daily review written"
+    },
+    {
+      "ts": "2026-12-19T07:50:34Z",
+      "type": "problem",
+      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
+    },
+    {
+      "ts": "2026-12-19T07:50:34Z",
+      "type": "scan",
+      "fetched": 200,
+      "judged": 0,
+      "researched": 0,
+      "bets": 0
+    },
+    {
       "ts": "2026-12-19T07:35:29Z",
       "type": "problem",
       "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
@@ -10625,27 +10643,6 @@
       "q": "Bitcoin price on Dec 19, 2026? ($47,000 or above)",
       "url": "https://kalshi.com/markets/kxbtcd/bitcoin-price-on-dec-19-2026/kxbtcd-26dec1917",
       "probe": false
-    },
-    {
-      "ts": "2026-12-18T22:20:33Z",
-      "type": "problem",
-      "text": "kalshi: fetch hit its page limit after 60 pages; far-dated markets left out"
-    },
-    {
-      "ts": "2026-12-18T22:20:33Z",
-      "type": "scan",
-      "fetched": 200,
-      "judged": 0,
-      "researched": 0,
-      "bets": 1
-    },
-    {
-      "ts": "2026-12-18T22:06:02Z",
-      "type": "win",
-      "strategy": "favorites",
-      "amount": 51.69,
-      "q": "Bitcoin price on Dec 18, 2026? ($40,000 or above)",
-      "url": "https://kalshi.com/markets/kxbtcd/bitcoin-price-on-dec-18-2026/kxbtcd-26dec1817"
     }
   ],
   "plan_usage": {
@@ -12169,17 +12166,16 @@
       "questions": 3
     },
     "retro": {
-      "ts": "2026-12-18T19:38:15Z",
-      "headline": "Another quiet half-day: the forecasters judged nothing in 48 cycles, the only new bets were 4 from favorites, and every strategy shown is locked, so there is nothing sound to change until Joey answers the backlog (p78/p79).",
+      "ts": "2026-12-19T07:53:08Z",
+      "headline": "Over the last 12 hours, 46 cycles judged no markets and only the locked favorites test bet (6 times); all three strategies in this report are locked, so there is nothing I can tune, and more proposals would only pile onto a code backlog that hasn't been answered since October.",
       "went_well": [
-        "Mention follow is up $217 on $852 staked, 17 wins in 28 settled (+$25 per $100). Its 30-60c bets made +$311 on 15. That is under 30 results, so it is noise, not a finding.",
-        "Mention NO is close to flat: down $328 on $3,041 staked over 98 settled, about -$11 per $100. It loses slowly but has no blowups.",
-        "Of the forecasters, Claude direct comes closest to the market: Brier 0.174 against the market's 0.146 on all its markets, and 0.200 vs 0.164 on 958 paired markets. In sports it edges the market, 0.176 vs 0.180 on 204 markets."
+        "Mention follow is up $216.79 on $852 staked (+$25 per $100, 17 wins in 28). Its 30-60c bets made +$311 on $406 (10 of 15). That rests on fewer than 30 markets, so it is an encouraging experiment, not a finding.",
+        "Mention NO's stakes are small (about $30 a bet), so its losses stay small. It is down $328 on 98 settled, -$11 per $100."
       ],
       "went_badly": [
-        "Favorites is down $41.6k on 659 settled. It wins 88% of the time (582 of 659) and still loses about $6.40 per $100, because at its prices one loss wipes out many wins. Its forward test is locked, and p66/p70/p73/p76 to close it are still unanswered.",
-        "Every forecaster still trails the market price. Paired Brier: market 0.164, Claude 0.200, Jev + research 0.217, Jev alone 0.245. No source's measured skill is clearly above zero.",
-        "The pipeline still looks broken: 0 judged and 0 resolved-and-reviewed in 48 cycles, the yardstick and gate ledger are empty, and main and the other Jev strategies are missing from this report. Since my tuning or challenger ideas can't place bets or be judged, I am proposing nothing new rather than a"
+        "Favorites is down $41.3k on 664 settled (-$6.3 per $100 on $653k staked). It won 88% of its bets, but paying 60c and up needs an even higher win rate. Its $682k total staked is far beyond the 0.25% probe size, which p57 and p73 already flag.",
+        "No forecaster beats the market. On 958 paired markets, the market scores a Brier of 0.164, against 0.200 for Claude direct and 0.217 for Jev + research. Claude's sports edge (0.176 vs 0.180 on 204 markets) is within noise.",
+        "The pipeline still looks broken. 0 markets were judged this period, main, original and the challengers are missing from the report, the yardstick and gate ledger are empty, and no rule has changed since October 11. Three earlier challenger proposals (ch55, ch61, ch62) were marked invalid with no rea"
       ]
     },
     "auto_start": true,
