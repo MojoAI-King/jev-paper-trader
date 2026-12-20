@@ -4,16 +4,24 @@ Kind: Living.
 
 ## RESUME HERE
 
-Written: 2026-11-12 01:31 EST
+Written: 2026-12-20 02:15 EST
 
+- **State:** Project SHUT DOWN 2026-12-20 at Joey's request: Trading cycle workflow disabled; no cycles, bets or writes. GitHub billed this repo $0.00 for all of 2026 (public repo). Evidence: gh workflow list: Trading cycle disabled_manually; last run 50594453691 completed 07:04 UTC; GitHub billing page read 2026-12-20; 172 tests OK.
+- **Next:** Nothing. Restart only if Joey asks: gh workflow enable "Trading cycle"
+- **Blocked:** nothing
+- **Watch out:** Worker cron still pings GitHub every 15 min and is refused (free); repo secrets remain (unusable while disabled); Joey may delete repo, Worker or secrets himself; never make the repo private with the workflow on
+- **Git:** master @ c37a89eb, 4 tracked uncommitted, 4 untracked
+- **CI:** master green on GitHub (read 2026-12-20 07:15 UTC)
+
+## Earlier
+
+### 2026-11-12 01:31 EST
 - **State:** Project costs nothing: sharp retired, ODDS_API_KEY out of the workflow, and Joey reports he cancelled The Odds API plan (2026-11-12, user-reported in chat, not checked on the vendor's site). Live bots: mention_no, mention_follow, favorites on free Kalshi/Polymarket data. Evidence: Joey in chat 2026-11-12: I cancelled it; live cycle 43160661333 showed no sharp line and jev_used false.
 - **Next:** Check-in on the three bots (trading-health, settled bets, page)
 - **Blocked:** nothing
 - **Watch out:** Keep the repo public (private repos pay for Actions minutes); never add a paid feed or ANTHROPIC_API_KEY; a stash holds a reformatted policy.json to discard
 - **Git:** master @ 151f981e, 0 tracked uncommitted, 2 untracked
 - **CI:** master green on GitHub (read 2026-11-12 06:31 UTC)
-
-## Earlier
 
 ### 2026-11-12 01:12 EST
 - **State:** Project costs nothing: sharp retired, ODDS_API_KEY out of the workflow; live bots mention_no, mention_follow, favorites on free data. Joey asked me to cancel The Odds API plan in his browser; the Chrome extension is not connected (no browsers listed), so it is not cancelled. Evidence: tabs_context_mcp: extension not connected (twice); list_connected_browsers: empty.
@@ -46,11 +54,3 @@ Written: 2026-11-12 01:31 EST
 - **Watch out:** Score backtests at quotes the strategy could take; a 15-min cadence cannot win a speed race against Kalshi market makers; cancel only bets a named bug placed; a stash holds a reformatted policy.json to discard
 - **Git:** master @ dd988c0c, 2 tracked uncommitted, 3 untracked
 - **CI:** master green on GitHub (read 2026-10-27 00:08 UTC)
-
-### 2026-10-26 19:40 EDT
-- **State:** New for-fun strategy 'favorites' live: heavy favorites 90-97c settling within 5 days, 1.5% flat bets, up to 40 a day; hard caps 3% and 50/day in code; locked. Safe strategies unchanged. Evidence: 166 offline tests OK; commit 4dcbdf5 pushed to master.
-- **Next:** Confirm favorites places bets on the next cycle (health, portfolios/favorites.json); Oct check-in: settled mention bets, mention_forward early read; Kalshi-vs-Pinnacle lag test
-- **Blocked:** nothing
-- **Watch out:** Score backtests at quotes the strategy could take; a 15-min cadence cannot win a speed race against Kalshi market makers; cancel only bets a named bug placed; a stash holds a reformatted policy.json to discard
-- **Git:** master @ 4dcbdf5a, 0 tracked uncommitted, 2 untracked
-- **CI:** master green on GitHub (read 2026-10-26 23:40 UTC)
