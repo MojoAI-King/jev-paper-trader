@@ -3,6 +3,10 @@
 Kind: Living. Updated 2026-11-12. How the live system runs, how to check it, and what to do when
 something breaks. For the design see PLAN.md; for the learning loop, docs/LEARNING.md.
 
+**Shut down 2026-12-20.** The "Trading cycle" workflow is disabled and nothing runs. The Worker's cron trigger
+still fires, but GitHub refuses to start a cycle while the workflow is off. To restart, run
+`gh workflow enable "Trading cycle"`. Everything below describes the system as it ran.
+
 ## What runs where
 
 | Piece | Where | Schedule |

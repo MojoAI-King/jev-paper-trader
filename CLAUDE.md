@@ -39,6 +39,9 @@
 - Tune behavior in `policy.json`, not in code. Keep hard limits (stake caps, exposure caps) in code-enforced policy.
 - Run the offline tests before and after changes: `python3 -m unittest discover -s tests -t .`
 - For Jev/TypeSafe API details, use the TypeSafe skill and the live docs at https://docs.typesafe.ai/llms.txt.
+- **SHUT DOWN 2026-12-20** (Joey: "shutting this project down completely and want it not costing me a thing"). The
+  "Trading cycle" workflow is disabled. Don't re-enable it, run cycles, or add anything that costs money, unless Joey
+  asks. See `docs/decisions/2026-12-20-shut-the-project-down-9abb.md`. What follows describes the system as it was.
 - **It's live.** GitHub Actions runs a cycle about every 15 minutes and is the only writer of `papertrade_data/`. Never
   run `cycle`, `scan`, `settle` or `review` locally while it's on; read-only commands (`health`, `learn`,
   `report`, `markets`) are fine. Runbook: `docs/OPERATIONS.md`. Start a session with the

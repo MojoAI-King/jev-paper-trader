@@ -6,7 +6,7 @@ Kind: Living. Task record.
 - **State:** in-progress
 - **Branch:** master
 - **Owner:** unassigned
-- **Updated:** 2026-11-12T06:08:12.591Z
+- **Updated:** 2026-12-20T07:15:09.250Z
 
 ## Request
 
@@ -239,9 +239,16 @@ not yet written
 - **Next:** No next step was recorded before compaction; read git status and this record, then record a checkpoint.
 - **Git:** master @ 885db623, 0 tracked uncommitted, 2 untracked
 
+### 2026-12-20T07:15:09.250Z
+
+- **State:** Project SHUT DOWN 2026-12-20 at Joey's request: Trading cycle workflow disabled; no cycles, bets or writes. GitHub billed this repo $0.00 for all of 2026 (public repo).
+- **Evidence:** gh workflow list: Trading cycle disabled_manually; last run 50594453691 completed 07:04 UTC; GitHub billing page read 2026-12-20; 172 tests OK
+- **Next:** Nothing. Restart only if Joey asks: gh workflow enable "Trading cycle"
+- **Git:** master @ c37a89eb, 4 tracked uncommitted, 4 untracked
+
 ## Handoff
 
-- **State:** American English across the repo (Joey: no British English): page text, comments, tests, docs, review prompt; data keys cancelled_bets/cancelled and file names kept. Evidence: python3 -m unittest discover -s tests -t .: 171 OK.
-- **Next:** Watch next cycle: page shows Favorites, no favorites bet under $500, page loss gone; Oct check-in; Kalshi-vs-Pinnacle lag test
+- **State:** Project SHUT DOWN 2026-12-20 at Joey's request: Trading cycle workflow disabled; no cycles, bets or writes. GitHub billed this repo $0.00 for all of 2026 (public repo). Evidence: gh workflow list: Trading cycle disabled_manually; last run 50594453691 completed 07:04 UTC; GitHub billing page read 2026-12-20; 172 tests OK.
+- **Next:** Nothing. Restart only if Joey asks: gh workflow enable "Trading cycle"
 - **Blocked:** nothing
-- **Watch out:** Score backtests at quotes the strategy could take; a 15-min cadence cannot win a speed race against Kalshi market makers; cancel only bets a named bug placed; a stash holds a reformatted policy.json to discard
+- **Watch out:** Worker cron still pings GitHub every 15 min and is refused (free); repo secrets remain (unusable while disabled); Joey may delete repo, Worker or secrets himself; never make the repo private with the workflow on
